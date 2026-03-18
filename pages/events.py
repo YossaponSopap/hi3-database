@@ -41,6 +41,6 @@ for cat_key, cat_label in categories.items():
                 st.image(row['Image'], width='stretch')
             else:
                 st.write("🖼️ No Image")
-            st.markdown(f"**{row['Name']}**")  # ใหญ่ขึ้น
+            st.markdown(f"**{row['Name']}**")
 
     st.divider()

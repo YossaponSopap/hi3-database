@@ -1,0 +1,327 @@
+﻿Character,Battlesuits,Rank,Lvl,HP,SP,ATK,DEF,CRT
+Kiana Kaslana,White Comet,SSS,80.0,2405.0,204.0,400.0,224.0,48.0
+Kiana Kaslana,White Comet,SS,80.0,2104.0,196.0,350.0,196.0,42.0
+Kiana Kaslana,White Comet,S,80.0,1804.0,187.0,300.0,168.0,36.0
+Kiana Kaslana,White Comet,A,80.0,1503.0,179.0,250.0,140.0,30.0
+Kiana Kaslana,White Comet,B,80.0,1202.0,170.0,200.0,112.0,24.0
+Kiana Kaslana,Valkyrie Ranger,SSS,80.0,2138.0,102.0,534.0,224.0,35.0
+Kiana Kaslana,Valkyrie Ranger,SS,80.0,1871.0,98.0,467.0,196.0,49.0
+Kiana Kaslana,Valkyrie Ranger,S,80.0,1603.0,93.0,400.0,168.0,42.0
+Kiana Kaslana,Valkyrie Ranger,A,80.0,1336.0,89.0,334.0,140.0,35.0
+Kiana Kaslana,Void Drifter,SSS,80.0,2138.0,102.0,534.0,224.0,56.0
+Kiana Kaslana,Void Drifter,SS,80.0,1871.0,98.0,467.0,196.0,49.0
+Kiana Kaslana,Void Drifter,S,80.0,1603.0,93.0,400.0,168.0,42.0
+Kiana Kaslana,Void Drifter,A,80.0,1336.0,89.0,334.0,140.0,35.0
+Kiana Kaslana,Divine Prayer,SSS,80.0,2138.0,153.0,400.0,320.0,48.0
+Kiana Kaslana,Divine Prayer,SS,80.0,1871.0,147.0,350.0,280.0,42.0
+Kiana Kaslana,Divine Prayer,S,80.0,1603.0,140.0,300.0,240.0,36.0
+Kiana Kaslana,Divine Prayer,A,80.0,1336.0,134.0,250.0,200.0,30.0
+Kiana Kaslana,Knight Moonbeam,SSS,80.0,2138.0,255.0,534.0,256.0,48.0
+Kiana Kaslana,Knight Moonbeam,SS,80.0,1871.0,245.0,467.0,224.0,42.0
+Kiana Kaslana,Knight Moonbeam,S,80.0,1603.0,234.0,400.0,192.0,36.0
+Kiana Kaslana,Herrscher of the Void,SSS,80.0,1871.0,255.0,668.0,192.0,56.0
+Kiana Kaslana,Herrscher of the Void,SS,80.0,1637.0,245.0,584.0,168.0,49.0
+Kiana Kaslana,Herrscher of the Void,S,80.0,1403.0,234.0,501.0,144.0,42.0
+Kiana Kaslana,Herrscher of Flamescion,SSS,80.0,2673.0,153.0,668.0,224.0,40.0
+Kiana Kaslana,Herrscher of Flamescion,SS,80.0,2338.0,147.0,584.0,196.0,35.0
+Kiana Kaslana,Herrscher of Flamescion,S,80.0,2004.0,140.0,501.0,168.0,30.0
+Kiana Kaslana,Herrscher of Finality,SSS,80.0,2138.0,255.0,668.0,192.0,40.0
+Kiana Kaslana,Herrscher of Finality,SS,80.0,1871.0,245.0,584.0,168.0,35.0
+Kiana Kaslana,Herrscher of Finality,S,80.0,1603.0,234.0,501.0,144.0,30.0
+Kiana Kaslana,Ba-Dum! Fiery Wishing Star,,,,,,,
+Raiden Mei,Crimson Impulse,SSS,80.0,1871.0,102.0,601.0,128.0,40.0
+Raiden Mei,Crimson Impulse,SS,80.0,1637.0,98.0,526.0,112.0,35.0
+Raiden Mei,Crimson Impulse,S,80.0,1403.0,93.0,451.0,96.0,30.0
+Raiden Mei,Crimson Impulse,A,80.0,1169.0,89.0,375.0,80.0,25.0
+Raiden Mei,Crimson Impulse,B,80.0,935.0,85.0,300.0,64.0,20.0
+Raiden Mei,Valkyrie Bladestrike,SSS,80.0,1603.0,204.0,601.0,128.0,48.0
+Raiden Mei,Valkyrie Bladestrike,SS,80.0,1403.0,196.0,526.0,112.0,42.0
+Raiden Mei,Valkyrie Bladestrike,S,80.0,1202.0,187.0,451.0,96.0,36.0
+Raiden Mei,Valkyrie Bladestrike,A,80.0,1002.0,179.0,375.0,80.0,30.0
+Raiden Mei,Striker Fulminata,SSS,80.0,1603.0,204.0,601.0,128.0,48.0
+Raiden Mei,Striker Fulminata,SS,80.0,1403.0,196.0,526.0,112.0,42.0
+Raiden Mei,Striker Fulminata,S,80.0,1202.0,187.0,451.0,96.0,36.0
+Raiden Mei,Striker Fulminata,A,80.0,1002.0,179.0,375.0,80.0,30.0
+Raiden Mei,Shadow Dash,SSS,80.0,1871.0,153.0,601.0,192.0,40.0
+Raiden Mei,Shadow Dash,SS,80.0,1637.0,147.0,526.0,168.0,35.0
+Raiden Mei,Shadow Dash,S,80.0,1403.0,140.0,451.0,144.0,30.0
+Raiden Mei,Shadow Dash,A,80.0,1169.0,134.0,375.0,120.0,25.0
+Raiden Mei,Danzai Spectramancer,SSS,80.0,1871.0,153.0,601.0,192.0,40.0
+Raiden Mei,Danzai Spectramancer,SS,80.0,1637.0,147.0,526.0,168.0,35.0
+Raiden Mei,Danzai Spectramancer,S,80.0,1403.0,140.0,451.0,144.0,30.0
+Raiden Mei,Danzai Spectramancer,A,80.0,1169.0,134.0,375.0,120.0,25.0
+Raiden Mei,Lightning Empress,SSS,80.0,1603.0,255.0,668.0,128.0,48.0
+Raiden Mei,Lightning Empress,SS,80.0,1403.0,245.0,584.0,112.0,42.0
+Raiden Mei,Lightning Empress,S,80.0,1202.0,234.0,501.0,96.0,36.0
+Raiden Mei,Herrscher of Thunder,SSS,80.0,1603.0,255.0,668.0,256.0,48.0
+Raiden Mei,Herrscher of Thunder,SS,80.0,1403.0,245.0,584.0,224.0,42.0
+Raiden Mei,Herrscher of Thunder,S,80.0,1202.0,234.0,501.0,192.0,36.0
+Raiden Mei,Herrscher of Origin,SSS,80.0,2138.0,153.0,668.0,256.0,56.0
+Raiden Mei,Herrscher of Origin,SS,80.0,1871.0,147.0,584.0,224.0,49.0
+Raiden Mei,Herrscher of Origin,S,80.0,1603.0,140.0,501.0,192.0,42.0
+Raiden Mei,Xentinel · Dawnbearing Crescent,,,,,,,
+Bronya Zaychik,Valkyrie Chariot,SSS,80.0,1603.0,102.0,534.0,320.0,32.0
+Bronya Zaychik,Valkyrie Chariot,SS,80.0,1403.0,98.0,467.0,280.0,28.0
+Bronya Zaychik,Valkyrie Chariot,S,80.0,1202.0,93.0,400.0,240.0,24.0
+Bronya Zaychik,Valkyrie Chariot,A,80.0,1002.0,89.0,334.0,200.0,20.0
+Bronya Zaychik,Valkyrie Chariot,B,80.0,801.0,85.0,267.0,160.0,16.0
+Bronya Zaychik,Snowy Sniper,SSS,80.0,1603.0,153.0,534.0,320.0,32.0
+Bronya Zaychik,Snowy Sniper,SS,80.0,1403.0,147.0,467.0,280.0,28.0
+Bronya Zaychik,Snowy Sniper,S,80.0,1202.0,140.0,400.0,240.0,24.0
+Bronya Zaychik,Snowy Sniper,A,80.0,1002.0,134.0,334.0,200.0,20.0
+Bronya Zaychik,Yamabuki Armor,SSS,80.0,2138.0,102.0,534.0,384.0,32.0
+Bronya Zaychik,Yamabuki Armor,SS,80.0,1871.0,98.0,467.0,336.0,28.0
+Bronya Zaychik,Yamabuki Armor,S,80.0,1603.0,93.0,400.0,288.0,24.0
+Bronya Zaychik,Yamabuki Armor,A,80.0,1336.0,89.0,334.0,240.0,20.0
+Bronya Zaychik,Drive Kometa,SSS,80.0,2138.0,102.0,534.0,384.0,32.0
+Bronya Zaychik,Drive Kometa,SS,80.0,1871.0,98.0,467.0,336.0,28.0
+Bronya Zaychik,Drive Kometa,S,80.0,1603.0,93.0,400.0,288.0,24.0
+Bronya Zaychik,Drive Kometa,A,80.0,1336.0,89.0,334.0,240.0,20.0
+Bronya Zaychik,Wolf's Dawn,SSS,80.0,1603.0,153.0,467.0,192.0,56.0
+Bronya Zaychik,Wolf's Dawn,SS,80.0,1403.0,147.0,409.0,168.0,49.0
+Bronya Zaychik,Wolf's Dawn,S,80.0,1202.0,140.0,350.0,144.0,42.0
+Bronya Zaychik,Wolf's Dawn,A,80.0,1002.0,134.0,292.0,120.0,35.0
+Bronya Zaychik,Dimension Breaker,SSS,80.0,2138.0,204.0,601.0,320.0,32.0
+Bronya Zaychik,Dimension Breaker,SS,80.0,1871.0,196.0,526.0,280.0,28.0
+Bronya Zaychik,Dimension Breaker,S,80.0,1603.0,187.0,451.0,240.0,24.0
+Bronya Zaychik,Black Nucleus,SSS,80.0,1871.0,255.0,601.0,192.0,56.0
+Bronya Zaychik,Black Nucleus,SS,80.0,1637.0,245.0,526.0,168.0,49.0
+Bronya Zaychik,Black Nucleus,S,80.0,1403.0,234.0,451.0,144.0,42.0
+Bronya Zaychik,Herrscher of Reason,SSS,80.0,1871.0,255.0,668.0,224.0,48.0
+Bronya Zaychik,Herrscher of Reason,SS,80.0,1637.0,245.0,584.0,196.0,42.0
+Bronya Zaychik,Herrscher of Reason,S,80.0,1403.0,234.0,501.0,168.0,36.0
+Bronya Zaychik,Haxxor Bunny,SSS,80.0,2673.0,255.0,534.0,224.0,48.0
+Bronya Zaychik,Haxxor Bunny,SS,80.0,2338.0,245.0,467.0,196.0,42.0
+Bronya Zaychik,Haxxor Bunny,S,80.0,2004.0,234.0,400.0,168.0,36.0
+Bronya Zaychik,Haxxor Bunny,A,80.0,1670.0,223.0,334.0,140.0,30.0
+Bronya Zaychik,Silverwing: N-EX,SSS,80.0,1871.0,255.0,668.0,224.0,40.0
+Bronya Zaychik,Silverwing: N-EX,SS,80.0,1637.0,245.0,584.0,196.0,35.0
+Bronya Zaychik,Silverwing: N-EX,S,80.0,1403.0,234.0,501.0,168.0,30.0
+Bronya Zaychik,Herrscher of Truth,SSS,80.0,1871.0,255.0,668.0,224.0,40.0
+Bronya Zaychik,Herrscher of Truth,SS,80.0,1637.0,245.0,584.0,196.0,35.0
+Bronya Zaychik,Herrscher of Truth,S,80.0,1403.0,234.0,501.0,168.0,30.0
+Murata Himeko,Battle Storm,SSS,80.0,3207.0,102.0,534.0,224.0,40.0
+Murata Himeko,Battle Storm,SS,80.0,2806.0,98.0,467.0,196.0,35.0
+Murata Himeko,Battle Storm,S,80.0,2405.0,93.0,400.0,168.0,30.0
+Murata Himeko,Battle Storm,A,80.0,2004.0,89.0,334.0,140.0,25.0
+Murata Himeko,Battle Storm,B,80.0,1603.0,85.0,267.0,112.0,20.0
+Murata Himeko,Valkyrie Triumph,SSS,80.0,2673.0,255.0,534.0,224.0,48.0
+Murata Himeko,Valkyrie Triumph,SS,80.0,2338.0,245.0,467.0,196.0,42.0
+Murata Himeko,Valkyrie Triumph,S,80.0,2004.0,234.0,400.0,168.0,36.0
+Murata Himeko,Valkyrie Triumph,A,80.0,1670.0,223.0,334.0,140.0,30.0
+Murata Himeko,Scarlet Fusion,SSS,80.0,2673.0,204.0,534.0,192.0,40.0
+Murata Himeko,Scarlet Fusion,SS,80.0,2338.0,196.0,467.0,168.0,35.0
+Murata Himeko,Scarlet Fusion,S,80.0,2004.0,187.0,400.0,144.0,30.0
+Murata Himeko,Scarlet Fusion,A,80.0,1670.0,179.0,334.0,120.0,25.0
+Murata Himeko,Blood Rose,SSS,80.0,2673.0,153.0,668.0,224.0,40.0
+Murata Himeko,Blood Rose,SS,80.0,2339.0,147.0,585.0,196.0,35.0
+Murata Himeko,Blood Rose,S,80.0,2005.0,141.0,501.0,168.0,30.0
+Murata Himeko,Kriegsmesser,SSS,80.0,2673.0,205.0,535.0,192.0,40.0
+Murata Himeko,Kriegsmesser,SS,80.0,2339.0,196.0,468.0,168.0,35.0
+Murata Himeko,Kriegsmesser,S,80.0,2005.0,188.0,401.0,144.0,30.0
+Murata Himeko,Kriegsmesser,A,80.0,1671.0,179.0,334.0,120.0,25.0
+Murata Himeko,Vermilion Knight: Eclipse,SSS,80.0,2405.0,255.0,668.0,192.0,32.0
+Murata Himeko,Vermilion Knight: Eclipse,SS,80.0,2104.0,245.0,584.0,168.0,28.0
+Murata Himeko,Vermilion Knight: Eclipse,S,80.0,1804.0,234.0,501.0,144.0,24.0
+Yae Sakura,Gyakushinn Miko,SSS,80.0,1603.0,204.0,668.0,128.0,48.0
+Yae Sakura,Gyakushinn Miko,SS,80.0,1403.0,196.0,584.0,112.0,42.0
+Yae Sakura,Gyakushinn Miko,S,80.0,1202.0,187.0,501.0,96.0,36.0
+Yae Sakura,Gyakushinn Miko,A,80.0,1002.0,179.0,417.0,80.0,30.0
+Yae Sakura,Goushinnso Memento,SSS,80.0,1603.0,255.0,601.0,128.0,64.0
+Yae Sakura,Goushinnso Memento,SS,80.0,1403.0,245.0,526.0,112.0,56.0
+Yae Sakura,Goushinnso Memento,S,80.0,1202.0,234.0,451.0,96.0,48.0
+Yae Sakura,Flame Sakitama,SSS,80.0,1603.0,255.0,601.0,128.0,48.0
+Yae Sakura,Flame Sakitama,SS,80.0,1403.0,245.0,526.0,112.0,42.0
+Yae Sakura,Flame Sakitama,S,80.0,1202.0,234.0,451.0,96.0,36.0
+Yae Sakura,Flame Sakitama,A,80.0,1002.0,223.0,375.0,80.0,30.0
+Yae Sakura,Darkbolt Jonin,SSS,80.0,1603.0,255.0,601.0,128.0,48.0
+Yae Sakura,Darkbolt Jonin,SS,80.0,1403.0,245.0,526.0,112.0,42.0
+Yae Sakura,Darkbolt Jonin,S,80.0,1202.0,234.0,451.0,96.0,36.0
+Yae Sakura,Darkbolt Jonin,A,80.0,1002.0,223.0,375.0,80.0,30.0
+Theresa Apocalypse,Valkyrie Pledge,SSS,80.0,1871.0,153.0,468.0,224.0,48.0
+Theresa Apocalypse,Valkyrie Pledge,SS,80.0,1637.0,147.0,409.0,196.0,42.0
+Theresa Apocalypse,Valkyrie Pledge,S,80.0,1403.0,141.0,351.0,168.0,36.0
+Theresa Apocalypse,Valkyrie Pledge,A,80.0,1169.0,134.0,292.0,140.0,30.0
+Theresa Apocalypse,Violet Executer,SSS,80.0,2138.0,205.0,535.0,257.0,40.0
+Theresa Apocalypse,Violet Executer,SS,80.0,1871.0,196.0,468.0,224.0,35.0
+Theresa Apocalypse,Violet Executer,S,80.0,1604.0,188.0,401.0,192.0,30.0
+Theresa Apocalypse,Twilight Paladin,SSS,80.0,2138.0,204.0,668.0,256.0,40.0
+Theresa Apocalypse,Twilight Paladin,SS,80.0,1871.0,196.0,584.0,224.0,35.0
+Theresa Apocalypse,Twilight Paladin,S,80.0,1603.0,187.0,501.0,192.0,30.0
+Theresa Apocalypse,Sakuno Rondo,SSS,80.0,1603.0,204.0,534.0,192.0,56.0
+Theresa Apocalypse,Sakuno Rondo,SS,80.0,1403.0,196.0,467.0,168.0,49.0
+Theresa Apocalypse,Sakuno Rondo,S,80.0,1202.0,187.0,400.0,144.0,42.0
+Theresa Apocalypse,Sakuno Rondo,A,80.0,1002.0,179.0,334.0,120.0,35.0
+Theresa Apocalypse,Celestial Hymn,SSS,80.0,2405.0,255.0,534.0,224.0,56.0
+Theresa Apocalypse,Celestial Hymn,SS,80.0,2104.0,245.0,467.0,196.0,49.0
+Theresa Apocalypse,Celestial Hymn,S,80.0,1804.0,234.0,400.0,168.0,42.0
+Theresa Apocalypse,Luna Kindred,SSS,80.0,2138.0,153.0,601.0,224.0,64.0
+Theresa Apocalypse,Luna Kindred,SS,80.0,1871.0,147.0,526.0,196.0,56.0
+Theresa Apocalypse,Luna Kindred,S,80.0,1603.0,140.0,451.0,168.0,48.0
+Theresa Apocalypse,Luna Kindred,A,80.0,1336.0,134.0,375.0,140.0,40.0
+Theresa Apocalypse,Starlit Astrologos,SSS,80.0,1603.0,255.0,534.0,192.0,56.0
+Theresa Apocalypse,Starlit Astrologos,SS,80.0,1403.0,245.0,467.0,168.0,49.0
+Theresa Apocalypse,Starlit Astrologos,S,80.0,1202.0,234.0,400.0,144.0,42.0
+Theresa Apocalypse,Starlit Astrologos,A,80.0,1002.0,223.0,334.0,120.0,35.0
+Theresa Apocalypse,Lunar Vow: Crimson Love,,,,,,,
+Theresa Apocalypse,Schicksal's Imperative,,,,,,,
+Fu Hua,Valkyrie Accipiter,SSS,80.0,2673.0,102.0,601.0,256.0,48.0
+Fu Hua,Valkyrie Accipiter,SS,80.0,2338.0,98.0,526.0,224.0,42.0
+Fu Hua,Valkyrie Accipiter,S,80.0,2004.0,93.0,451.0,192.0,36.0
+Fu Hua,Valkyrie Accipiter,A,80.0,1670.0,89.0,375.0,160.0,30.0
+Fu Hua,Hawk of the Fog,SSS,80.0,2673.0,102.0,601.0,256.0,48.0
+Fu Hua,Hawk of the Fog,SS,80.0,2338.0,98.0,526.0,224.0,42.0
+Fu Hua,Hawk of the Fog,S,80.0,2004.0,93.0,451.0,192.0,36.0
+Fu Hua,Hawk of the Fog,A,80.0,1670.0,89.0,375.0,160.0,30.0
+Fu Hua,Phoenix,SSS,80.0,1871.0,205.0,601.0,257.0,32.0
+Fu Hua,Phoenix,SS,80.0,1637.0,196.0,526.0,224.0,28.0
+Fu Hua,Phoenix,S,80.0,1403.0,188.0,451.0,192.0,24.0
+Fu Hua,Night Squire,SSS,80.0,2138.0,204.0,534.0,192.0,64.0
+Fu Hua,Night Squire,SS,80.0,1871.0,196.0,467.0,168.0,56.0
+Fu Hua,Night Squire,S,80.0,1603.0,187.0,400.0,144.0,48.0
+Fu Hua,Night Squire,A,80.0,1336.0,179.0,334.0,120.0,40.0
+Fu Hua,Shadow Knight,SSS,80.0,2138.0,256.0,642.0,224.0,48.0
+Fu Hua,Shadow Knight,SS,80.0,1871.0,245.0,561.0,196.0,42.0
+Fu Hua,Shadow Knight,S,80.0,1604.0,235.0,481.0,168.0,36.0
+Fu Hua,Azure Empyrea,SSS,80.0,1871.0,255.0,668.0,224.0,48.0
+Fu Hua,Azure Empyrea,SS,80.0,1637.0,245.0,584.0,196.0,42.0
+Fu Hua,Azure Empyrea,S,80.0,1403.0,234.0,501.0,168.0,36.0
+Fu Hua,Herrscher of Sentience,SSS,80.0,1871.0,255.0,668.0,192.0,64.0
+Fu Hua,Herrscher of Sentience,SS,80.0,1637.0,245.0,584.0,168.0,56.0
+Fu Hua,Herrscher of Sentience,S,80.0,1403.0,234.0,501.0,144.0,48.0
+Fu Hua,Fenghuang of Vicissitude,SSS,80.0,4490.0,204.0,668.0,192.0,64.0
+Fu Hua,Fenghuang of Vicissitude,SS,80.0,3929.0,196.0,584.0,168.0,56.0
+Fu Hua,Fenghuang of Vicissitude,S,80.0,3367.0,187.0,501.0,144.0,48.0
+Kallen Kaslana,Ritual Imayoh,SSS,80.0,2138.0,204.0,467.0,192.0,56.0
+Kallen Kaslana,Ritual Imayoh,SS,80.0,1871.0,196.0,409.0,168.0,49.0
+Kallen Kaslana,Ritual Imayoh,S,80.0,1603.0,187.0,350.0,144.0,42.0
+Kallen Kaslana,Ritual Imayoh,A,80.0,1336.0,179.0,292.0,120.0,35.0
+Kallen Kaslana,Sixth Serenade,SSS,80.0,2405.0,255.0,601.0,192.0,40.0
+Kallen Kaslana,Sixth Serenade,SS,80.0,2104.0,245.0,526.0,168.0,35.0
+Kallen Kaslana,Sixth Serenade,S,80.0,1804.0,234.0,451.0,144.0,30.0
+Kallen Kaslana,Sündenjäger,SSS,80.0,1603.0,255.0,601.0,224.0,56.0
+Kallen Kaslana,Sündenjäger,SS,80.0,1403.0,245.0,526.0,196.0,49.0
+Kallen Kaslana,Sündenjäger,S,80.0,1202.0,234.0,451.0,168.0,42.0
+Kallen Kaslana,Sündenjäger,A,80.0,1002.0,223.0,375.0,140.0,35.0
+Rita Rossweisse,Umbral Rose,SSS,80.0,1871.0,204.0,601.0,192.0,64.0
+Rita Rossweisse,Umbral Rose,SS,80.0,1637.0,196.0,526.0,168.0,56.0
+Rita Rossweisse,Umbral Rose,S,80.0,1403.0,187.0,451.0,144.0,48.0
+Rita Rossweisse,Umbral Rose,A,80.0,1169.0,179.0,375.0,120.0,40.0
+Rita Rossweisse,Phantom Iron,SSS,80.0,2138.0,153.0,534.0,256.0,56.0
+Rita Rossweisse,Phantom Iron,SS,80.0,1871.0,147.0,467.0,224.0,49.0
+Rita Rossweisse,Phantom Iron,S,80.0,1603.0,140.0,400.0,192.0,42.0
+Rita Rossweisse,Phantom Iron,A,80.0,1336.0,134.0,334.0,160.0,35.0
+Rita Rossweisse,Argent Knight: Artemis,SSS,80.0,2405.0,204.0,668.0,224.0,32.0
+Rita Rossweisse,Argent Knight: Artemis,SS,80.0,2104.0,196.0,584.0,196.0,28.0
+Rita Rossweisse,Argent Knight: Artemis,S,80.0,1804.0,187.0,501.0,168.0,24.0
+Rita Rossweisse,Fallen Rosemary,SSS,80.0,2138.0,204.0,668.0,224.0,32.0
+Rita Rossweisse,Fallen Rosemary,SS,80.0,1871.0,196.0,584.0,196.0,28.0
+Rita Rossweisse,Fallen Rosemary,S,80.0,1603.0,187.0,501.0,168.0,24.0
+Rita Rossweisse,Spina Astera,SSS,80.0,2138.0,204.0,668.0,224.0,32.0
+Rita Rossweisse,Spina Astera,SS,80.0,1871.0,196.0,584.0,196.0,28.0
+Rita Rossweisse,Spina Astera,S,80.0,1603.0,187.0,501.0,168.0,24.0
+Rita Rossweisse,Miss Espionage,,,,,,,
+Seele Vollerei,Swallowtail Phantasm,SSS,80.0,1603.0,255.0,601.0,224.0,64.0
+Seele Vollerei,Swallowtail Phantasm,SS,80.0,1403.0,245.0,526.0,196.0,56.0
+Seele Vollerei,Swallowtail Phantasm,S,80.0,1202.0,234.0,451.0,168.0,48.0
+Seele Vollerei,Swallowtail Phantasm,A,80.0,1002.0,223.0,375.0,140.0,40.0
+Seele Vollerei,Stygian Nymph,SSS,80.0,1871.0,204.0,668.0,224.0,56.0
+Seele Vollerei,Stygian Nymph,SS,80.0,1637.0,196.0,584.0,196.0,49.0
+Seele Vollerei,Stygian Nymph,S,80.0,1403.0,187.0,501.0,168.0,42.0
+Seele Vollerei,Starchasm Nyx,SSS,80.0,2405.0,255.0,668.0,224.0,48.0
+Seele Vollerei,Starchasm Nyx,SS,80.0,2104.0,245.0,584.0,196.0,42.0
+Seele Vollerei,Starchasm Nyx,S,80.0,1804.0,234.0,501.0,168.0,36.0
+Seele Vollerei,Herrscher of Rebirth,,,,,,,
+Liliya Olenyeva,Blueberry Blitz,SSS,80.0,2405.0,179.0,534.0,156.0,40.0
+Liliya Olenyeva,Blueberry Blitz,SS,80.0,2104.0,171.0,467.0,224.0,35.0
+Liliya Olenyeva,Blueberry Blitz,S,80.0,1804.0,164.0,400.0,192.0,30.0
+Liliya Olenyeva,Blueberry Blitz,A,80.0,1503.0,156.0,334.0,160.0,25.0
+Rozaliya Olenyeva,Molotov Cherry,SSS,80.0,1871.0,204.0,668.0,160.0,56.0
+Rozaliya Olenyeva,Molotov Cherry,SS,80.0,1637.0,196.0,584.0,140.0,49.0
+Rozaliya Olenyeva,Molotov Cherry,S,80.0,1403.0,187.0,501.0,120.0,42.0
+Rozaliya Olenyeva,Fervent Tempo Δ,SSS,80.0,1871.0,204.0,668.0,160.0,56.0
+Rozaliya Olenyeva,Fervent Tempo Δ,SS,80.0,1637.0,196.0,584.0,140.0,49.0
+Rozaliya Olenyeva,Fervent Tempo Δ,S,80.0,1403.0,187.0,501.0,120.0,42.0
+Durandal,Valkyrie Gloria,SSS,80.0,1603.0,255.0,601.0,256.0,56.0
+Durandal,Valkyrie Gloria,SS,80.0,1403.0,245.0,526.0,224.0,49.0
+Durandal,Valkyrie Gloria,S,80.0,1202.0,234.0,451.0,192.0,42.0
+Durandal,Valkyrie Gloria,A,80.0,1002.0,223.0,375.0,160.0,35.0
+Durandal,Bright Knight: Excelsis,SSS,80.0,1871.0,204.0,668.0,224.0,56.0
+Durandal,Bright Knight: Excelsis,SS,80.0,1637.0,196.0,584.0,196.0,49.0
+Durandal,Bright Knight: Excelsis,S,80.0,1403.0,187.0,501.0,168.0,42.0
+Durandal,Dea Anchora,SSS,80.0,1871.0,204.0,668.0,224.0,56.0
+Durandal,Dea Anchora,SS,80.0,1637.0,196.0,584.0,196.0,49.0
+Durandal,Dea Anchora,S,80.0,1403.0,187.0,501.0,168.0,42.0
+Durandal,Palatinus Equinox,SSS,80.0,1871.0,204.0,668.0,224.0,56.0
+Durandal,Palatinus Equinox,SS,80.0,1637.0,196.0,584.0,196.0,49.0
+Durandal,Palatinus Equinox,S,80.0,1403.0,187.0,501.0,168.0,42.0
+Durandal,Reign Solaris,,,,,,,
+Asuka,Blazing Hope,,,,,,,
+Fischl,Prinzessin der Verurteilung!,SSS,80.0,1871.0,255.0,534.0,224.0,48.0
+Fischl,Prinzessin der Verurteilung!,SS,80.0,1637.0,245.0,467.0,196.0,42.0
+Fischl,Prinzessin der Verurteilung!,S,80.0,1403.0,234.0,400.0,168.0,36.0
+Fischl,Prinzessin der Verurteilung!,A,80.0,1169.0,223.0,334.0,140.0,30.0
+Elysia,Miss Pink Elf♪,SSS,80.0,1871.0,204.0,668.0,224.0,64.0
+Elysia,Miss Pink Elf♪,SS,80.0,1637.0,196.0,584.0,196.0,56.0
+Elysia,Miss Pink Elf♪,S,80.0,1403.0,187.0,501.0,168.0,48.0
+Elysia,Herrscher of Human: Ego,SSS,80.0,2138.0,255.0,668.0,224.0,56.0
+Elysia,Herrscher of Human: Ego,SS,80.0,1871.0,245.0,584.0,196.0,49.0
+Elysia,Herrscher of Human: Ego,S,80.0,1603.0,234.0,501.0,168.0,42.0
+Elysia,Hi♪ Love Elf♥,,,,,,,
+Natasha Cioara,Midnight Absinthe,SSS,80.0,2138.0,204.0,601.0,224.0,81.0
+Natasha Cioara,Midnight Absinthe,SS,80.0,1871.0,196.0,526.0,196.0,75.0
+Natasha Cioara,Midnight Absinthe,S,80.0,1603.0,187.0,451.0,168.0,70.0
+Natasha Cioara,Midnight Absinthe,A,80.0,1403.0,181.0,395.0,147.0,69.0
+Mobius,Infinite Ouroboros,SSS,80.0,2138.0,204.0,668.0,224.0,81.0
+Mobius,Infinite Ouroboros,SS,80.0,1871.0,196.0,584.0,196.0,75.0
+Mobius,Infinite Ouroboros,S,80.0,1603.0,187.0,501.0,168.0,70.0
+Carole Pepper,Sweet 'n' Spicy,SSS,80.0,2138.0,204.0,601.0,224.0,81.0
+Carole Pepper,Sweet 'n' Spicy,SS,80.0,1871.0,196.0,526.0,196.0,75.0
+Carole Pepper,Sweet 'n' Spicy,S,80.0,1603.0,187.0,451.0,168.0,70.0
+Carole Pepper,Sweet 'n' Spicy,A,80.0,1336.0,179.0,375.0,140.0,69.0
+Pardofelis,Reverist Calico,SSS,80.0,2138.0,255.0,534.0,256.0,97.0
+Pardofelis,Reverist Calico,SS,80.0,1871.0,245.0,467.0,224.0,91.0
+Pardofelis,Reverist Calico,S,80.0,1603.0,234.0,400.0,192.0,87.0
+Pardofelis,Reverist Calico,A,80.0,1336.0,223.0,334.0,160.0,85.0
+Aponia,Disciplinary Perdition,SSS,80.0,2138.0,204.0,668.0,224.0,81.0
+Aponia,Disciplinary Perdition,SS,80.0,1871.0,196.0,584.0,196.0,75.0
+Aponia,Disciplinary Perdition,S,80.0,1603.0,187.0,501.0,168.0,70.0
+Eden,Golden Diva,SSS,80.0,2138.0,255.0,534.0,224.0,31.0
+Eden,Golden Diva,SS,80.0,1871.0,245.0,467.0,196.0,28.0
+Eden,Golden Diva,S,80.0,1603.0,234.0,400.0,168.0,24.0
+Eden,Golden Diva,A,80.0,1336.0,223.0,334.0,140.0,20.0
+Griseo,Starry Impression,SSS,80.0,1603.0,153.0,601.0,224.0,81.0
+Griseo,Starry Impression,SS,80.0,1403.0,147.0,526.0,196.0,75.0
+Griseo,Starry Impression,S,80.0,1252.0,142.0,469.0,175.0,70.0
+Griseo,Starry Impression,A,80.0,1202.0,140.0,451.0,168.0,69.0
+Griseo,Cosmic Expression,,,,,,,
+Vill-V,Helical Contraption,SSS,80.0,2405.0,204.0,668.0,224.0,56.0
+Vill-V,Helical Contraption,SS,80.0,2104.0,196.0,584.0,196.0,49.0
+Vill-V,Helical Contraption,S,80.0,1804.0,187.0,501.0,168.0,42.0
+Li Sushang,Jade Knight,SSS,80.0,1871.0,306.0,601.0,256.0,32.0
+Li Sushang,Jade Knight,SS,80.0,1637.0,294.0,526.0,224.0,28.0
+Li Sushang,Jade Knight,S,80.0,1403.0,281.0,451.0,192.0,24.0
+Li Sushang,Peregrine Sword,,,,,,,
+Ai Hyperion Λ,Chrono Navi,SSS,80.0,2138.0,204.0,534.0,256.0,32.0
+Ai Hyperion Λ,Chrono Navi,SS,80.0,1871.0,196.0,467.0,224.0,28.0
+Ai Hyperion Λ,Chrono Navi,S,80.0,1603.0,187.0,400.0,192.0,48.0
+Ai Hyperion Λ,Chrono Navi,A,80.0,1336.0,179.0,334.0,160.0,20.0
+Susannah Manatt,Valkyrie Quicksand,,,,,,,
+PROMETHEUS,Terminal Aide 0017,,,,,,,
+Misteln Schariac,Dreamweaver,,,,,,,
+Shigure Kira,Sugary Starburst,,,,,,,
+Sirin,Miracle ☆ Magical Girl,,,,,,,
+Senadina,Deepspace Anchor: First Light,SSS,80.0,2405.0,204.0,668.0,192.0,48.0
+Senadina,Deepspace Anchor: First Light,SS,80.0,2104.0,196.0,584.0,168.0,42.0
+Senadina,Deepspace Anchor: First Light,S,80.0,1804.0,187.0,501.0,144.0,36.0
+Erdős Helia,Valkyrie Boltstorm,,,,,,,
+Erdős Helia,Planar Armament: Warped Spacetime,,,,,,,
+Coralie 6626 Planck,Valkyrie Blastmetal,,,,,,,
+Coralie 6626 Planck,Behold! Fate-Defying Dragon,,,,,,,
+Thelema Nutriscu,Mad Pleasure: Shadowbringer,SSS,80.0,2405.0,204.0,668.0,224.0,48.0
+Thelema Nutriscu,Mad Pleasure: Shadowbringer,SS,80.0,2104.0,196.0,584.0,196.0,42.0
+Thelema Nutriscu,Mad Pleasure: Shadowbringer,S,80.0,1804.0,187.0,501.0,168.0,36.0
+"""Lantern""",Lone Destruction: Shadowchaser,,,,,,,
+Songque,Jovial Deception: Shadowdimmer,,,,,,,
+Vita,Lone Planetfarer,,,,,,,
+Sparkle,Thousand-Faced Maestro: Cameo!,,,,,,,
